@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Advanced Network DevTools",
+  "version": "1.0.0",
+  "description": "Chrome DevTools extension that enhances the network panel.",
+  "devtools_page": "devtools.html",
+  "permissions": [
+    "devtools"
+  ],
+  "action": {
+    "default_title": "Advanced Network"
+  }
+}
